@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Browser" parent="@style/Theme.Browser.Base">
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
